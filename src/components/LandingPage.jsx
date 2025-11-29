@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import LightRays from './LightRays';
-import ProfileCard from './ProfileCard'; // Re-importing ProfileCard
-import TextType from './TextType'; // Importing TextType
+import ProfileCard from './ProfileCard';
+import TextType from './TextType';
 
 const LandingPage = () => {
     return (
@@ -55,7 +55,7 @@ const LandingPage = () => {
                     handle="harshcodes"
                     status="Online"
                     contactText="Contact Me"
-                    avatarUrl="src\assets\hi.png"
+                    avatarUrl="src/assets/images/hi.png"
                     showUserInfo={true}
                     enableTilt={true}
                     enableMobileTilt={false}
