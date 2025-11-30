@@ -59,7 +59,7 @@ const About = () => {
           <div className="flex justify-center">
             <div className="relative group">
               <img
-                src="src\assets\hi.png"
+                src="src\assets\images\hi.png"
                 alt="Profile"
                 className="rounded-full shadow-2xl border-4 border-cyan-400 group-hover:border-pink-400 transition-all duration-500 w-64 h-64 object-cover mx-auto animate-bounce"
               />

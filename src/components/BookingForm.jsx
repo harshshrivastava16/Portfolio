@@ -29,10 +29,10 @@ const BookingForm = () => {
     // 1️⃣ Send confirmation email to the user
     emailjs
       .send(
-        "service_raukhec",
-        "template_sne3z61",
+        import.meta.env.VITE_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_EMAILJS_USER_TEMPLATE,
         formData,
-        "T2V5Eh--JhQ5jYvDi"
+        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
       )
       .then(() => {
         console.log("✅ Confirmation email sent to user");

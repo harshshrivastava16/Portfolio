@@ -18,28 +18,27 @@ const Contact = () => {
     try {
       // 1) Send confirmation to the user
       await emailjs.send(
-        'service_raukhec', 
-        'template_sne3z61', 
+        import.meta.env.VITE_EMAILJS_SERVICE_ID, 
+        import.meta.env.VITE_EMAILJS_USER_TEMPLATE, 
         {
           name: formData.name,
           email: formData.email,
           message: formData.message,
         },
-        'T2V5Eh--JhQ5jYvDi'
+        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
       );
 
-      // 2) Send notification to admin (your email is already set as recipient in the template)
+      // 2) Send notification to admin
       await emailjs.send(
-      'service_raukhec',
-        'template_fny9ah2',
+        import.meta.env.VITE_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_EMAILJS_ADMIN_TEMPLATE,
         {
           name: formData.name,
           email: formData.email,
           message: formData.message,
-          // optional: include explicit to_email if your template is set to use it
-          to_email: 'harshdurg1611@gmail.com',
+          to_email: import.meta.env.VITE_CONTACT_EMAIL,
         },
-        'T2V5Eh--JhQ5jYvDi'
+        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
       );
 
       setSubmitMessage('✅ Thank you! Your message has been sent.');
